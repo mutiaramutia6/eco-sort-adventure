@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Eco Sort Adventure</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/gameplay.css">
+  <link rel="stylesheet" href="css/result.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section id="game-screen" class="screen game-screen active" aria-label="Area permainan memilah sampah">
+      <div class="story-card">
+        <div class="bubble">
+          <img src="assets/images/characters/child_sad.png" alt="Anak sedih">
+          <span class="arrow">-&gt;</span>
+          <img src="assets/images/characters/child_happy.png" alt="Anak senang">
+        </div>
+        <div class="beach-sign">
+          <h1>Anak itu terlihat sedih.</h1>
+          <p>Mari bantu dia membersihkan pantai dengan memilah sampah organik dan anorganik!</p>
+        </div>
+      </div>
+
+      <div id="beach-stage" class="beach-stage">
+        <button class="trash-item" type="button" draggable="true" data-trash-id="banana_peel" data-type="organic" aria-label="Kulit pisang">
+          <img src="assets/images/trash/banana_peel.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="brokoli" data-type="organic" aria-label="Brokoli">
+          <img src="assets/images/trash/brokoli.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="fishbone" data-type="organic" aria-label="Tulang ikan">
+          <img src="assets/images/trash/fishbone.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="sosis" data-type="organic" aria-label="Sosis">
+          <img src="assets/images/trash/sosis.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="plastic_bottle" data-type="inorganic" aria-label="Botol plastik">
+          <img src="assets/images/trash/plastic_bottle.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="straw" data-type="inorganic" aria-label="Sedotan">
+          <img src="assets/images/trash/straw.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="plastikbungkusan" data-type="inorganic" aria-label="Plastik bungkusan">
+          <img src="assets/images/trash/plastikbungkusan.png" alt="">
+        </button>
+        <button class="trash-item" type="button" draggable="true" data-trash-id="plastic_bag" data-type="inorganic" aria-label="Kantong plastik">
+          <img src="assets/images/trash/plastic_bag.png" alt="">
+        </button>
+      </div>
+
+      <div class="bins-area">
+        <button class="bin organic" type="button" data-bin="organic" aria-label="Tempat sampah organik">
+          <img src="assets/images/bins/organic_bin.png" alt="">
+          <span>Organik</span>
+        </button>
+        <button class="bin inorganic" type="button" data-bin="inorganic" aria-label="Tempat sampah anorganik">
+          <img src="assets/images/bins/inorganic_bin.png" alt="">
+          <span>Anorganik</span>
+        </button>
+      </div>
+
+      <img id="mood-character" class="character stage-character" src="assets/images/characters/child_sad.png" alt="Anak sedih menunggu pantai bersih">
+
+      <div class="score-pill" aria-live="polite">
+        <span>Bersih</span>
+        <strong id="score-label">0/8</strong>
+      </div>
+    </section>
+
+    <section id="result-screen" class="screen result-screen" aria-label="Pantai selesai dibersihkan">
+      <img id="result-character" class="character result-character" src="assets/images/characters/child_happy.png" alt="Anak senang">
+      <h2>Pantai Bersih!</h2>
+      <p>Hebat! Semua sampah sudah dipilah dengan benar.</p>
+      <button id="retry-button" class="image-button" type="button">
+        <img src="assets/images/ui/btn_retry.png" alt="">
+        <span>Main Lagi</span>
+      </button>
+    </section>
+  </main>
+
+  <script src="js/audio.js"></script>
+  <script src="js/score.js"></script>
+  <script src="js/dragdrop.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
